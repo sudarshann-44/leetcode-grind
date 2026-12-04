@@ -13,6 +13,10 @@ class Solution(object):
         :rtype: Optional[ListNode]
         """
 
+        # solving this by using the 2 pointer so when fast reaches to end the slow lands on the middle node
+        # then we remove the link
+        #  
+
         if head is None or head.next is None:
             return None
         
